@@ -1,4 +1,4 @@
-# mdatp-perf-troubleshoot.sh
+# MDE-Troubleshooter-Linux.sh
 
 An interactive bash menu for troubleshooting **Microsoft Defender for Endpoint (MDE) performance issues on Linux**, wrapping the diagnostic steps from the [official Microsoft Learn guide](https://learn.microsoft.com/en-us/defender-endpoint/linux-support-perf).
 
