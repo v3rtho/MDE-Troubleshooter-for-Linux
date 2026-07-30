@@ -19,10 +19,10 @@ Every action you run is captured into a log file and can be exported as a single
 
 ```bash
 # Make it executable
-chmod +x mdatp-perf-troubleshoot.sh
+chmod +x MDE-Troubleshooter-Linux.sh
 
 # Run (use sudo if you need Hot Event Sources or log-level commands)
-sudo ./mdatp-perf-troubleshoot.sh
+sudo ./MDE-Troubleshooter-Linux.sh
 ```
 
 > **Note:** When run with `sudo`, reports are always saved to the **invoking user's** home directory — never to `/root`.
